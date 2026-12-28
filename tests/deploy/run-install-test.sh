@@ -9,7 +9,7 @@ dnf install -y -q podman systemd shadow-utils diffutils >/dev/null
 
 # Work on a copy: install.sh renders from its own directory.
 work="$(mktemp -d)"
-cp -r "${SOURCE}/deploy" "${work}/deploy"
+cp -R "${SOURCE}/deploy" "${work}/deploy"
 install="${work}/deploy/install.sh"
 
 stubs="$(mktemp -d)"
